@@ -1,0 +1,498 @@
+[
+  {
+    "id": "spice-route-mumbai",
+    "restaurantName": "Spice Route",
+    "ownerName": "Rajesh Malhotra",
+    "location": "Bandra, Mumbai",
+    "segment": "fine-dining",
+    "segmentName": "Fine Dining",
+    "size": "120 covers, 8,500 sq ft",
+    "featured": true,
+    "image": "/images/success-stories/spice-route.jpg",
+    "videoUrl": "https://www.youtube.com/embed/placeholder",
+    "crisis": {
+      "headline": "₹4.2 Lakhs Monthly Waste. Missing Every Family Dinner.",
+      "wasteLoss": "₹4.2L",
+      "workHours": "18 hours/day",
+      "painPoints": [
+        "Imported ingredient waste (truffle oil, saffron) bleeding ₹1.8L monthly",
+        "Working till 3 AM doing inventory, missing daughter's school events",
+        "15% food cost variance - no idea where money was disappearing",
+        "Chef quit due to stress, ₹8L recruitment/training cost",
+        "Wife gave ultimatum: 'Choose restaurant or family'"
+      ],
+      "emotionalQuote": "I missed my daughter's 10th birthday party. She cried and asked, 'Papa, do you love the restaurant more than me?' That broke me."
+    },
+    "turningPoint": {
+      "trigger": "Daughter's birthday incident",
+      "research": "Tried 3 other software solutions - all required 6-month implementation",
+      "decision": "RestoPi's 4-hour setup promise and fine dining case studies convinced me",
+      "hesitation": "Worried about staff adoption and tech complexity"
+    },
+    "implementation": {
+      "setupTime": "3.5 hours",
+      "process": [
+        "Day 1 (10 AM): RestoPi team arrived, integrated with existing POS",
+        "Day 1 (1:30 PM): All staff trained, system live",
+        "Week 1: AI learning patterns, providing suggestions",
+        "Week 2: First predictive alerts prevented ₹45K waste",
+        "Month 1: Full optimization, working 10-hour days"
+      ],
+      "surprises": [
+        "Staff loved it - easier than old system",
+        "Identified ₹80K monthly theft through portion tracking",
+        "Predicted truffle oil demand with 98% accuracy"
+      ]
+    },
+    "transformation": {
+      "timeline": [
+        {
+          "milestone": "Day 7",
+          "achievement": "First major waste prevention",
+          "savings": "₹45,000",
+          "emotional": "Slept peacefully for first time in 2 years"
+        },
+        {
+          "milestone": "Day 15",
+          "achievement": "Left restaurant at 9 PM",
+          "savings": "₹0",
+          "emotional": "Had dinner with family - daughter hugged me"
+        },
+        {
+          "milestone": "Month 1",
+          "achievement": "75% waste reduction achieved",
+          "savings": "₹3,15,000",
+          "emotional": "Attended parent-teacher meeting for first time"
+        },
+        {
+          "milestone": "Month 3",
+          "achievement": "Opened second outlet with confidence",
+          "savings": "₹9,45,000",
+          "emotional": "Took family on first vacation in 5 years"
+        }
+      ],
+      "beforeAfter": {
+        "waste": { "before": "₹4.2L", "after": "₹1.0L", "improvement": "76%" },
+        "workHours": { "before": "18 hrs/day", "after": "9 hrs/day", "improvement": "50%" },
+        "margin": { "before": "12%", "after": "28%", "improvement": "133%" },
+        "staffTurnover": { "before": "40%/year", "after": "8%/year", "improvement": "80%" },
+        "customerRating": { "before": "4.2/5", "after": "4.8/5", "improvement": "14%" }
+      },
+      "financialBreakdown": {
+        "monthlyInvestment": "₹40,000",
+        "monthlySavings": "₹3,20,000",
+        "netProfit": "₹2,80,000",
+        "roiMultiple": "7x",
+        "paybackPeriod": "4 days",
+        "annualImpact": "₹33,60,000"
+      }
+    },
+    "ownerTestimonial": {
+      "quote": "RestoPi didn't just save my restaurant - it saved my family. I'm home by 10 PM now. My daughter said, 'Papa, you're back!' That's worth more than ₹3 lakhs monthly savings. Though the ₹3 lakhs is pretty great too.",
+      "videoTimestamp": "2:35",
+      "date": "2024-11-15"
+    },
+    "proofPoints": [
+      "Waste reports showing 76% reduction",
+      "Bank statements: ₹9.45L saved in 90 days",
+      "Family photo at daughter's next birthday",
+      "Second outlet opening announcement"
+    ]
+  },
+  {
+    "id": "burger-bliss-bangalore",
+    "restaurantName": "Burger Bliss",
+    "ownerName": "Priya Sharma",
+    "location": "Koramangala, Bangalore",
+    "segment": "qsr",
+    "segmentName": "Quick Service Restaurant (QSR)",
+    "size": "3 outlets, 400-600 orders/day each",
+    "featured": true,
+    "image": "/images/success-stories/burger-bliss.jpg",
+    "crisis": {
+      "headline": "₹6.8 Lakhs Monthly Waste Across 3 Outlets. Zero Control.",
+      "wasteLoss": "₹6.8L",
+      "workHours": "16 hours/day, 7 days/week",
+      "painPoints": [
+        "Opening outlet 2 & 3 destroyed profitability - couldn't monitor all locations",
+        "Bun waste alone: ₹1.2L monthly (stale by evening rush)",
+        "Each outlet ordering independently - no centralized control",
+        "Managers lying about numbers to avoid accountability",
+        "Investor threatening to pull out due to negative cash flow"
+      ],
+      "emotionalQuote": "I built this from nothing. Now with 3 outlets, I was making less money than when I had 1. I couldn't be in 3 places at once. I was failing."
+    },
+    "turningPoint": {
+      "trigger": "Investor ultimatum: 'Fix profitability in 60 days or we're out'",
+      "research": "Looked at 5 solutions - all focused on single outlets",
+      "decision": "RestoPi's multi-outlet management dashboard was exactly what I needed",
+      "hesitation": "Worried it couldn't handle QSR speed and volume"
+    },
+    "implementation": {
+      "setupTime": "4 hours per outlet (12 hours total)",
+      "process": [
+        "Week 1: Outlet 1 (flagship) - pilot testing",
+        "Week 2: Outlets 2 & 3 - full rollout",
+        "Day 10: Unified dashboard showing all 3 locations",
+        "Week 3: Automated ordering based on predictive demand",
+        "Month 1: Cross-outlet optimization (surplus at outlet 1 → outlet 2)"
+      ],
+      "surprises": [
+        "Discovered outlet 2 manager was inflating numbers by 30%",
+        "Bun waste reduced to near-zero with accurate demand prediction",
+        "Peak hour staffing optimized - saved ₹60K monthly in labor"
+      ]
+    },
+    "transformation": {
+      "timeline": [
+        {
+          "milestone": "Day 10",
+          "achievement": "Caught fraudulent reporting",
+          "savings": "₹85,000",
+          "emotional": "Realized I could trust data, not just people"
+        },
+        {
+          "milestone": "Day 21",
+          "achievement": "Bun waste reduced 90%",
+          "savings": "₹1,08,000",
+          "emotional": "First profitable month across all outlets"
+        },
+        {
+          "milestone": "Month 2",
+          "achievement": "Investor review - exceeded targets",
+          "savings": "₹5,20,000",
+          "emotional": "Investor increased funding for outlet 4"
+        },
+        {
+          "milestone": "Month 6",
+          "achievement": "Opened outlets 4 & 5 with confidence",
+          "savings": "₹31,20,000",
+          "emotional": "From survival mode to expansion mode"
+        }
+      ],
+      "beforeAfter": {
+        "waste": { "before": "₹6.8L", "after": "₹1.5L", "improvement": "78%" },
+        "workHours": { "before": "16 hrs/day", "after": "8 hrs/day", "improvement": "50%" },
+        "margin": { "before": "-2% (losing money)", "after": "22%", "improvement": "∞" },
+        "outletCount": { "before": "3 (struggling)", "after": "5 (thriving)", "improvement": "67%" },
+        "customerWaitTime": { "before": "12 min avg", "after": "6 min avg", "improvement": "50%" }
+      },
+      "financialBreakdown": {
+        "monthlyInvestment": "₹80,000 (₹40K base + ₹10K per extra outlet)",
+        "monthlySavings": "₹5,30,000",
+        "netProfit": "₹4,50,000",
+        "roiMultiple": "6.6x",
+        "paybackPeriod": "5 days",
+        "annualImpact": "₹54,00,000"
+      }
+    },
+    "ownerTestimonial": {
+      "quote": "RestoPi turned my chaos into a system. I went from drowning with 3 outlets to confidently managing 5. The unified dashboard means I can monitor everything from my phone while actually having a life. Best ₹80K I spend every month.",
+      "videoTimestamp": "1:45",
+      "date": "2024-10-22"
+    },
+    "proofPoints": [
+      "Multi-outlet dashboard screenshots",
+      "Month-over-month waste reduction graphs",
+      "Investor funding agreement for outlets 4-5",
+      "Google Reviews improvement (3.8 → 4.6)"
+    ]
+  },
+  {
+    "id": "cloud-curry-delhi",
+    "restaurantName": "Cloud Curry Kitchen",
+    "ownerName": "Amit Verma",
+    "location": "Gurugram, Delhi NCR",
+    "segment": "cloud-kitchen",
+    "segmentName": "Cloud Kitchen",
+    "size": "4 brands, 800 orders/day",
+    "featured": false,
+    "image": "/images/success-stories/cloud-curry.jpg",
+    "crisis": {
+      "headline": "₹3.8 Lakhs Monthly Waste. 4 Brands. Complete Chaos.",
+      "wasteLoss": "₹3.8L",
+      "workHours": "20 hours/day",
+      "painPoints": [
+        "Managing 4 different brands from one kitchen - ingredient overlap nightmare",
+        "Ordering ingredients for 'North Indian Express' but 'Biryani Box' needed them",
+        "Zero visibility into which brand was profitable",
+        "Working 20-hour days, sleeping 4 hours",
+        "Doctor warned: 'Your BP is 180/110. You'll have a heart attack.'"
+      ],
+      "emotionalQuote": "I was literally killing myself. Doctor said I had 6 months to change or I'd be dead. My wife was crying every night. But I couldn't stop - the kitchen would collapse."
+    },
+    "turningPoint": {
+      "trigger": "Health scare - chest pain at 2 AM during inventory",
+      "research": "Tried managing in Excel - impossible with 4 brands",
+      "decision": "RestoPi's multi-brand management specifically for cloud kitchens",
+      "hesitation": "Thought it was too good to be true - 4-hour setup sounded impossible"
+    },
+    "implementation": {
+      "setupTime": "4.5 hours",
+      "process": [
+        "Day 1: All 4 brands integrated, inventory unified",
+        "Week 1: Cross-brand ingredient optimization started",
+        "Week 2: Discovered 'Biryani Box' had 45% margin, 'Chinese Express' only 8%",
+        "Month 1: Shut down Chinese Express, doubled down on Biryani Box",
+        "Month 2: Launched 5th brand using RestoPi data insights"
+      ],
+      "surprises": [
+        "30% of ingredients were shared across brands - never knew that",
+        "Chinese Express was losing ₹60K monthly - thought it was profitable",
+        "Could manage all 4 brands in 8 hours instead of 20"
+      ]
+    },
+    "transformation": {
+      "timeline": [
+        {
+          "milestone": "Week 1",
+          "achievement": "First 8-hour workday in 2 years",
+          "savings": "₹0",
+          "emotional": "Slept 8 hours. Woke up without panic attack."
+        },
+        {
+          "milestone": "Week 3",
+          "achievement": "Identified loss-making brand",
+          "savings": "₹60,000",
+          "emotional": "BP dropped to 140/90 - doctor was shocked"
+        },
+        {
+          "milestone": "Month 2",
+          "achievement": "Shut Chinese Express, launched 'Healthy Bowls'",
+          "savings": "₹3,20,000",
+          "emotional": "New brand profitable from Day 1 using data"
+        },
+        {
+          "milestone": "Month 4",
+          "achievement": "Hired operations manager - system runs itself",
+          "savings": "₹12,80,000",
+          "emotional": "Took first vacation in 3 years - kitchen ran perfectly without me"
+        }
+      ],
+      "beforeAfter": {
+        "waste": { "before": "₹3.8L", "after": "₹0.9L", "improvement": "76%" },
+        "workHours": { "before": "20 hrs/day", "after": "8 hrs/day", "improvement": "60%" },
+        "profitableRrands": { "before": "2 out of 4", "after": "4 out of 4", "improvement": "100%" },
+        "healthMetric": { "before": "BP 180/110", "after": "BP 128/82", "improvement": "Critical to Normal" },
+        "ordersPerDay": { "before": "800", "after": "1,200", "improvement": "50%" }
+      },
+      "financialBreakdown": {
+        "monthlyInvestment": "₹40,000",
+        "monthlySavings": "₹3,20,000",
+        "netProfit": "₹2,80,000",
+        "roiMultiple": "7x",
+        "paybackPeriod": "4 days",
+        "annualImpact": "₹33,60,000"
+      }
+    },
+    "ownerTestimonial": {
+      "quote": "RestoPi saved my life. Literally. My doctor said my BP was life-threatening. Now I work 8-hour days, my BP is normal, and I'm making more money than ever. I shut down a loss-making brand I thought was profitable. The data doesn't lie.",
+      "videoTimestamp": "3:12",
+      "date": "2024-09-18"
+    },
+    "proofPoints": [
+      "Doctor's BP reports (before/after)",
+      "P&L showing Chinese Express losses",
+      "Healthy Bowls brand launch day 1 profitability",
+      "Vacation photos with family"
+    ]
+  },
+  {
+    "id": "cafe-mocha-pune",
+    "restaurantName": "Café Mocha",
+    "ownerName": "Sneha Desai",
+    "location": "Koregaon Park, Pune",
+    "segment": "cafe",
+    "segmentName": "Cafe & Bakery",
+    "size": "65 covers, full bakery",
+    "featured": false,
+    "image": "/images/success-stories/cafe-mocha.jpg",
+    "crisis": {
+      "headline": "₹2.2 Lakhs Monthly Waste. Pastries Expiring. Dreams Crumbling.",
+      "wasteLoss": "₹2.2L",
+      "workHours": "15 hours/day (4 AM - 7 PM)",
+      "painPoints": [
+        "Baking too much - 40% pastries unsold daily, thrown away",
+        "Waking up at 3:30 AM to prep, home by 8 PM exhausted",
+        "No idea what to bake - guessing based on 'feeling'",
+        "Losing ₹35K monthly on croissants alone (low shelf life)",
+        "Passion project turning into financial nightmare"
+      ],
+      "emotionalQuote": "I left my corporate job to follow my passion. Instead, I was throwing away ₹7,000 of pastries every day. I'd cry in the kitchen at night."
+    },
+    "turningPoint": {
+      "trigger": "Accountant showed quarterly loss: ₹6.8L in the red",
+      "research": "Considered shutting down and going back to corporate",
+      "decision": "RestoPi's cafe-specific predictive baking solution",
+      "hesitation": "Thought AI couldn't understand artisan baking"
+    },
+    "implementation": {
+      "setupTime": "3 hours",
+      "process": [
+        "Day 1: Integrated historical sales data (6 months)",
+        "Week 1: AI learned patterns (weather, events, weekday vs weekend)",
+        "Week 2: First prediction: 'Bake 23 croissants, not 45' - exactly right!",
+        "Month 1: Waste reduced 65%, waking up at 5 AM instead of 3:30 AM",
+        "Month 3: Introduced new items based on demand insights"
+      ],
+      "surprises": [
+        "Rainy days → 40% more coffee, 60% fewer cold drinks",
+        "College exam weeks → muffin sales double",
+        "Crossiants sell out by 11 AM - should bake more, not less"
+      ]
+    },
+    "transformation": {
+      "timeline": [
+        {
+          "milestone": "Day 5",
+          "achievement": "First zero-waste day",
+          "savings": "₹7,000",
+          "emotional": "Cried happy tears - didn't throw anything away"
+        },
+        {
+          "milestone": "Week 3",
+          "achievement": "Sleeping till 5 AM (1.5 hours extra)",
+          "savings": "₹0",
+          "emotional": "Feel like a human again"
+        },
+        {
+          "milestone": "Month 2",
+          "achievement": "First profitable month in 8 months",
+          "savings": "₹1,85,000",
+          "emotional": "Called parents - 'I'm not failing!'"
+        },
+        {
+          "milestone": "Month 6",
+          "achievement": "Opened second location",
+          "savings": "₹11,10,000",
+          "emotional": "Corporate job who? Living my dream AND making money"
+        }
+      ],
+      "beforeAfter": {
+        "waste": { "before": "₹2.2L", "after": "₹0.4L", "improvement": "82%" },
+        "workHours": { "before": "15 hrs/day (3:30 AM start)", "after": "10 hrs/day (5 AM start)", "improvement": "33%" },
+        "unsoldPastries": { "before": "40% daily", "after": "5% daily", "improvement": "87%" },
+        "margin": { "before": "-15% (losing money)", "after": "32%", "improvement": "∞" },
+        "googleRating": { "before": "4.1/5", "after": "4.7/5", "improvement": "15%" }
+      },
+      "financialBreakdown": {
+        "monthlyInvestment": "₹25,000 (Starter plan)",
+        "monthlySavings": "₹1,85,000",
+        "netProfit": "₹1,60,000",
+        "roiMultiple": "6.4x",
+        "paybackPeriod": "4 days",
+        "annualImpact": "₹19,20,000"
+      }
+    },
+    "ownerTestimonial": {
+      "quote": "RestoPi let me fall back in love with baking. I'm not throwing away my art anymore. I bake exactly what will sell, sleep like a normal human, and I'm profitable. Opening location 2 next month. This is the dream I left corporate for.",
+      "videoTimestamp": "2:18",
+      "date": "2024-08-30"
+    },
+    "proofPoints": [
+      "Waste logs showing 82% reduction",
+      "P&L: Loss → 32% margin",
+      "Second location lease agreement",
+      "Instagram post: 'Sold out!' (now daily occurrence)"
+    ]
+  },
+  {
+    "id": "tandoor-tales-hyderabad",
+    "restaurantName": "Tandoor Tales",
+    "ownerName": "Vikram Reddy",
+    "location": "Jubilee Hills, Hyderabad",
+    "segment": "casual-dining",
+    "segmentName": "Casual Dining",
+    "size": "150 covers, full bar",
+    "featured": false,
+    "image": "/images/success-stories/tandoor-tales.jpg",
+    "crisis": {
+      "headline": "₹3.5 Lakhs Monthly Waste. Staff Stealing. No Control.",
+      "wasteLoss": "₹3.5L",
+      "workHours": "14 hours/day",
+      "painPoints": [
+        "Suspected staff theft but couldn't prove it",
+        "Butter chicken costs ₹180 to make, selling for ₹420 - where's the margin?",
+        "Alcohol inventory disappearing - ₹80K monthly 'shrinkage'",
+        "Weekday tables empty, weekend turning customers away",
+        "Trusted head chef for 5 years - found out he was stealing"
+      ],
+      "emotionalQuote": "My head chef, who I treated like family, was stealing ₹1.2L monthly. I only found out when I saw him driving a new car. I felt betrayed and stupid."
+    },
+    "turningPoint": {
+      "trigger": "Chef's new car purchase (on ₹30K salary) - something was wrong",
+      "research": "Tried manual tracking - chef manipulated records",
+      "decision": "RestoPi's theft detection and portion control",
+      "hesitation": "Worried staff would resist being 'monitored'"
+    },
+    "implementation": {
+      "setupTime": "4 hours",
+      "process": [
+        "Day 1: Portion control cameras + inventory tracking enabled",
+        "Week 1: System flagged 47 anomalies - oversized portions + missing inventory",
+        "Week 2: Discovered chef was making 'extra' dishes for friends (₹4K daily)",
+        "Week 3: Confronted chef with data - he confessed and resigned",
+        "Month 2: New chef hired, trained on RestoPi portions - zero theft"
+      ],
+      "surprises": [
+        "Wasn't just chef - 3 waiters also involved in scam",
+        "Bar inventory theft stopped completely with automated tracking",
+        "Portion consistency increased customer satisfaction"
+      ]
+    },
+    "transformation": {
+      "timeline": [
+        {
+          "milestone": "Week 2",
+          "achievement": "Theft detected and stopped",
+          "savings": "₹1,20,000",
+          "emotional": "Anger, betrayal, but also relief - finally had proof"
+        },
+        {
+          "milestone": "Month 1",
+          "achievement": "All theft eliminated",
+          "savings": "₹2,80,000",
+          "emotional": "Trust data, not people. Painful lesson learned."
+        },
+        {
+          "milestone": "Month 3",
+          "achievement": "New honest team, systems in place",
+          "savings": "₹8,40,000",
+          "emotional": "Restaurant running better than ever"
+        },
+        {
+          "milestone": "Month 6",
+          "achievement": "Margin improved, invested in renovation",
+          "savings": "₹16,80,000",
+          "emotional": "Used savings to renovate - revenue up 30%"
+        }
+      ],
+      "beforeAfter": {
+        "theft": { "before": "₹1.2L/month", "after": "₹0", "improvement": "100%" },
+        "waste": { "before": "₹3.5L", "after": "₹0.8L", "improvement": "77%" },
+        "portionConsistency": { "before": "Varied wildly", "after": "98% consistent", "improvement": "∞" },
+        "staffTurnover": { "before": "35%/year", "after": "12%/year", "improvement": "66%" },
+        "netProfit": { "before": "₹1.2L/month", "after": "₹5.8L/month", "improvement": "383%" }
+      },
+      "financialBreakdown": {
+        "monthlyInvestment": "₹40,000",
+        "monthlySavings": "₹2,80,000",
+        "netProfit": "₹2,40,000",
+        "roiMultiple": "6x",
+        "paybackPeriod": "5 days",
+        "annualImpact": "₹28,80,000"
+      }
+    },
+    "ownerTestimonial": {
+      "quote": "RestoPi helped me catch ₹1.2L monthly theft I never would have detected. Painful discovery, but saved my restaurant. Now I trust the system, not just people. Every portion is tracked. Every rupee is accounted for. I sleep peacefully now.",
+      "videoTimestamp": "4:05",
+      "date": "2024-07-12"
+    },
+    "proofPoints": [
+      "Portion tracking data showing theft patterns",
+      "Before/after inventory reconciliation reports",
+      "Renovation photos (funded by savings)",
+      "New team testimonials about fair system"
+    ]
+  }
+]

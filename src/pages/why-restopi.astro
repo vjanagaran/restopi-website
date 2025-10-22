@@ -1,0 +1,809 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+import WhatsAppButton from '../components/WhatsAppButton.astro';
+---
+
+<BaseLayout
+  title="Why RestoPi vs Alternatives - Complete Comparison | RestoPi"
+  description="Why 5,000+ restaurants chose RestoPi over hiring managers, Excel tracking, or traditional software. Side-by-side comparison with real ROI calculations."
+>
+<Navigation />
+
+<style>
+  .comparison-card {
+    transition: all 0.3s ease;
+  }
+  .comparison-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  }
+  .vs-badge {
+    position: relative;
+  }
+  .vs-badge::after {
+    content: 'VS';
+    position: absolute;
+    top: 50%;
+    right: -20px;
+    transform: translateY(-50%);
+    background: #C2410C;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 12px;
+  }
+  @keyframes checkmark {
+    0% { transform: scale(0); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+  }
+  .check-icon {
+    animation: checkmark 0.3s ease-out;
+  }
+  .calculator-input {
+    transition: all 0.3s ease;
+  }
+  .calculator-input:focus {
+    transform: scale(1.02);
+    box-shadow: 0 0 0 3px rgba(45, 42, 110, 0.1);
+  }
+</style>
+
+<!-- Hero Section -->
+<section class="bg-gradient-to-br from-[#2D2A6E] via-indigo-900 to-[#C2410C] text-white py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6">
+        Why 5,000+ Restaurants<br/>
+        Chose <span class="text-yellow-400">RestoPi</span> Over Alternatives
+      </h1>
+      <p class="text-xl md:text-2xl mb-8 text-gray-200">
+        We compared every option. Here's the truth about what actually works.
+      </p>
+      <div class="inline-block bg-white/10 backdrop-blur-sm px-6 py-3 rounded-full">
+        <p class="text-lg">
+          Spoiler: The "cheap" options cost you ₹2-7 lakhs monthly 💸
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quick Decision Matrix -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-4xl font-bold text-center mb-4 text-[#2D2A6E]">The Quick Decision Matrix</h2>
+    <p class="text-xl text-center text-gray-600 mb-12">Compare all options in 30 seconds</p>
+
+    <div class="overflow-x-auto">
+      <table class="w-full bg-white rounded-xl shadow-lg overflow-hidden">
+        <thead class="bg-[#2D2A6E] text-white">
+          <tr>
+            <th class="px-6 py-4 text-left">Criteria</th>
+            <th class="px-6 py-4 text-center">Hire Manager</th>
+            <th class="px-6 py-4 text-center">Excel Tracking</th>
+            <th class="px-6 py-4 text-center">Traditional Software</th>
+            <th class="px-6 py-4 text-center">Do Nothing</th>
+            <th class="px-6 py-4 text-center bg-green-600">RestoPi ✓</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200">
+          <tr>
+            <td class="px-6 py-4 font-semibold">Monthly Cost</td>
+            <td class="px-6 py-4 text-center text-red-600">₹40-60K + training</td>
+            <td class="px-6 py-4 text-center text-yellow-600">"Free" (your time)</td>
+            <td class="px-6 py-4 text-center text-red-600">₹30-50K + ₹2-5L setup</td>
+            <td class="px-6 py-4 text-center text-red-600">₹2-7L losses</td>
+            <td class="px-6 py-4 text-center text-green-600 font-bold">₹25-40K</td>
+          </tr>
+          <tr class="bg-gray-50">
+            <td class="px-6 py-4 font-semibold">Setup Time</td>
+            <td class="px-6 py-4 text-center">3-6 months</td>
+            <td class="px-6 py-4 text-center">Ongoing daily</td>
+            <td class="px-6 py-4 text-center">3-6 months</td>
+            <td class="px-6 py-4 text-center">N/A</td>
+            <td class="px-6 py-4 text-center text-green-600 font-bold">4 hours</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4 font-semibold">Predictive Intelligence</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center">⚠️ Limited</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center text-green-600 font-bold">✅ 95% accuracy</td>
+          </tr>
+          <tr class="bg-gray-50">
+            <td class="px-6 py-4 font-semibold">Works 24/7</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center">⚠️ Partial</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center text-green-600 font-bold">✅ Always</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4 font-semibold">Human Error Risk</td>
+            <td class="px-6 py-4 text-center">⚠️ High</td>
+            <td class="px-6 py-4 text-center">⚠️ Very High</td>
+            <td class="px-6 py-4 text-center">⚠️ Medium</td>
+            <td class="px-6 py-4 text-center">⚠️ Extreme</td>
+            <td class="px-6 py-4 text-center text-green-600 font-bold">✅ Minimal</td>
+          </tr>
+          <tr class="bg-gray-50">
+            <td class="px-6 py-4 font-semibold">Theft Detection</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center">⚠️ Basic</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center text-green-600 font-bold">✅ AI-powered</td>
+          </tr>
+          <tr>
+            <td class="px-6 py-4 font-semibold">Money-Back Guarantee</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center">❌</td>
+            <td class="px-6 py-4 text-center text-green-600 font-bold">✅ 60 days</td>
+          </tr>
+          <tr class="bg-green-50">
+            <td class="px-6 py-4 font-semibold text-lg">Average Monthly Savings</td>
+            <td class="px-6 py-4 text-center text-gray-500">₹20-40K (maybe)</td>
+            <td class="px-6 py-4 text-center text-gray-500">₹0-30K</td>
+            <td class="px-6 py-4 text-center text-gray-500">₹50K-1L</td>
+            <td class="px-6 py-4 text-center text-red-600 font-bold">-₹2-7L (losses)</td>
+            <td class="px-6 py-4 text-center text-green-600 font-bold text-xl">₹2-5L+</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="text-center mt-8">
+      <p class="text-lg text-gray-600 mb-4">The numbers don't lie. But let's break down each option...</p>
+    </div>
+  </div>
+</section>
+
+<!-- Detailed Comparisons -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-4xl font-bold text-center mb-12 text-[#2D2A6E]">The Real Cost of Alternatives</h2>
+
+    <div class="space-y-12">
+      <!-- Alternative 1: Hire a Manager -->
+      <div class="comparison-card bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-gray-200">
+        <div class="md:flex">
+          <div class="md:w-1/2 bg-gray-100 p-8 vs-badge">
+            <div class="mb-6">
+              <span class="px-4 py-2 bg-red-100 text-red-700 rounded-full text-sm font-semibold">ALTERNATIVE</span>
+            </div>
+            <h3 class="text-3xl font-bold mb-4 text-gray-900">💼 "Just Hire a Better Manager"</h3>
+
+            <div class="space-y-4 mb-6">
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Salary: ₹40-60K/month</p>
+                  <p class="text-sm text-gray-600">Plus PF, insurance, bonuses</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Training: 3-6 months</p>
+                  <p class="text-sm text-gray-600">Time + money investment, uncertain outcome</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">They quit, you're back to zero</p>
+                  <p class="text-sm text-gray-600">Average tenure: 18 months in restaurant industry</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Human error, bias, can't work 24/7</p>
+                  <p class="text-sm text-gray-600">Tired humans make mistakes</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+              <p class="font-bold text-red-900 mb-2">Real Cost Over 12 Months:</p>
+              <p class="text-3xl font-bold text-red-600">₹6-8 Lakhs</p>
+              <p class="text-sm text-gray-600 mt-1">+ recruitment, training, and turnover costs</p>
+            </div>
+          </div>
+
+          <div class="md:w-1/2 bg-gradient-to-br from-green-50 to-emerald-50 p-8">
+            <div class="mb-6">
+              <span class="px-4 py-2 bg-green-600 text-white rounded-full text-sm font-semibold">RESTOPI</span>
+            </div>
+            <h3 class="text-3xl font-bold mb-4 text-[#2D2A6E]">🤖 AI That Never Quits</h3>
+
+            <div class="space-y-4 mb-6">
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Cost: ₹25-40K/month</p>
+                  <p class="text-sm text-gray-600">No PF, no bonuses, predictable pricing</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Setup: 4 hours</p>
+                  <p class="text-sm text-gray-600">Expert team does everything, starts working immediately</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Never quits, never calls in sick</p>
+                  <p class="text-sm text-gray-600">Works 24/7/365 without breaks</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Zero human error, predictive intelligence</p>
+                  <p class="text-sm text-gray-600">AI learns your patterns, predicts demand</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-green-100 p-4 rounded-lg border border-green-300">
+              <p class="font-bold text-green-900 mb-2">Real Value Over 12 Months:</p>
+              <p class="text-3xl font-bold text-green-600">₹24-60 Lakhs Saved</p>
+              <p class="text-sm text-gray-600 mt-1">Investment: ₹3-5L | ROI: 6-12x</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alternative 2: Excel Tracking -->
+      <div class="comparison-card bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-gray-200">
+        <div class="md:flex">
+          <div class="md:w-1/2 bg-gray-100 p-8 vs-badge">
+            <div class="mb-6">
+              <span class="px-4 py-2 bg-red-100 text-red-700 rounded-full text-sm font-semibold">ALTERNATIVE</span>
+            </div>
+            <h3 class="text-3xl font-bold mb-4 text-gray-900">📊 "Track Everything in Excel"</h3>
+
+            <div class="space-y-4 mb-6">
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Cost: "Free" (but your time isn't)</p>
+                  <p class="text-sm text-gray-600">2-3 hours daily manual entry = ₹1.8L/month at ₹2K/hour</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Human error in every entry</p>
+                  <p class="text-sm text-gray-600">One wrong formula = disaster</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Zero predictions - reactive, not proactive</p>
+                  <p class="text-sm text-gray-600">You see problems after they happen</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Manual calculations eat your life</p>
+                  <p class="text-sm text-gray-600">You're a restaurant owner, not a data entry clerk</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+              <p class="font-bold text-red-900 mb-2">Real Cost Over 12 Months:</p>
+              <p class="text-3xl font-bold text-red-600">₹21.6 Lakhs</p>
+              <p class="text-sm text-gray-600 mt-1">Your time (₹1.8L/mo) + missed opportunities</p>
+            </div>
+          </div>
+
+          <div class="md:w-1/2 bg-gradient-to-br from-green-50 to-emerald-50 p-8">
+            <div class="mb-6">
+              <span class="px-4 py-2 bg-green-600 text-white rounded-full text-sm font-semibold">RESTOPI</span>
+            </div>
+            <h3 class="text-3xl font-bold mb-4 text-[#2D2A6E]">🤖 Automated Intelligence</h3>
+
+            <div class="space-y-4 mb-6">
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Cost: ₹40K/month</p>
+                  <p class="text-sm text-gray-600">Your time back = priceless (₹1.8L/month value)</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Zero manual entry - automatic tracking</p>
+                  <p class="text-sm text-gray-600">Integrated with your POS, zero effort</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Predictive intelligence - see Monday on Saturday</p>
+                  <p class="text-sm text-gray-600">AI tells you what to order before you run out</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Works while you sleep</p>
+                  <p class="text-sm text-gray-600">Be a restaurant owner, not a spreadsheet slave</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-green-100 p-4 rounded-lg border border-green-300">
+              <p class="font-bold text-green-900 mb-2">Real Value Over 12 Months:</p>
+              <p class="text-3xl font-bold text-green-600">₹24-36 Lakhs Saved</p>
+              <p class="text-sm text-gray-600 mt-1">Time saved + waste prevented | ROI: 5-7x</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alternative 3: Traditional Software -->
+      <div class="comparison-card bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-gray-200">
+        <div class="md:flex">
+          <div class="md:w-1/2 bg-gray-100 p-8 vs-badge">
+            <div class="mb-6">
+              <span class="px-4 py-2 bg-red-100 text-red-700 rounded-full text-sm font-semibold">ALTERNATIVE</span>
+            </div>
+            <h3 class="text-3xl font-bold mb-4 text-gray-900">💻 Traditional Restaurant Software</h3>
+
+            <div class="space-y-4 mb-6">
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Cost: ₹30-50K/month + ₹2-5L setup</p>
+                  <p class="text-sm text-gray-600">Huge upfront cost, long-term contracts</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Implementation: 3-6 months</p>
+                  <p class="text-sm text-gray-600">Consultants, training, chaos during transition</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Reactive, not predictive</p>
+                  <p class="text-sm text-gray-600">Shows you reports after damage is done</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-red-500 text-xl">❌</span>
+                <div>
+                  <p class="font-semibold">Still working till 2 AM looking at dashboards</p>
+                  <p class="text-sm text-gray-600">Data ≠ Liberation</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+              <p class="font-bold text-red-900 mb-2">Real Cost Over 12 Months:</p>
+              <p class="text-3xl font-bold text-red-600">₹6-11 Lakhs</p>
+              <p class="text-sm text-gray-600 mt-1">Setup (₹2-5L) + monthly fees + lost time</p>
+            </div>
+          </div>
+
+          <div class="md:w-1/2 bg-gradient-to-br from-green-50 to-emerald-50 p-8">
+            <div class="mb-6">
+              <span class="px-4 py-2 bg-green-600 text-white rounded-full text-sm font-semibold">RESTOPI</span>
+            </div>
+            <h3 class="text-3xl font-bold mb-4 text-[#2D2A6E]">🚀 Modern AI Platform</h3>
+
+            <div class="space-y-4 mb-6">
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Cost: ₹25-40K/month, zero setup cost</p>
+                  <p class="text-sm text-gray-600">No upfront investment, cancel anytime</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Implementation: 4 hours by our team</p>
+                  <p class="text-sm text-gray-600">Zero disruption, start saving immediately</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Predictive AI - 95% demand accuracy</p>
+                  <p class="text-sm text-gray-600">Prevents problems before they happen</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-green-500 text-xl check-icon">✅</span>
+                <div>
+                  <p class="font-semibold">Home by 10 PM - actual liberation</p>
+                  <p class="text-sm text-gray-600">System works while you live your life</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-green-100 p-4 rounded-lg border border-green-300">
+              <p class="font-bold text-green-900 mb-2">Real Value Over 12 Months:</p>
+              <p class="text-3xl font-bold text-green-600">₹24-60 Lakhs Saved</p>
+              <p class="text-sm text-gray-600 mt-1">Investment: ₹3-5L | ROI: 6-12x</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alternative 4: Do Nothing -->
+      <div class="comparison-card bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-red-300">
+        <div class="bg-gradient-to-r from-red-500 to-red-600 text-white p-8 text-center">
+          <h3 class="text-4xl font-bold mb-4">🔥 "Do Nothing" - The Most Expensive Option</h3>
+          <p class="text-xl mb-6">While you're thinking about it, you're losing money every single day.</p>
+
+          <div class="grid md:grid-cols-3 gap-6 mb-6">
+            <div class="bg-white/20 p-4 rounded-lg">
+              <p class="text-3xl font-bold mb-2">₹2-7L</p>
+              <p class="text-sm">Monthly waste losses</p>
+            </div>
+            <div class="bg-white/20 p-4 rounded-lg">
+              <p class="text-3xl font-bold mb-2">16+ hrs</p>
+              <p class="text-sm">Daily grind</p>
+            </div>
+            <div class="bg-white/20 p-4 rounded-lg">
+              <p class="text-3xl font-bold mb-2">60%</p>
+              <p class="text-sm">Restaurants fail in 3 years</p>
+            </div>
+          </div>
+
+          <div class="bg-red-900 p-6 rounded-xl">
+            <p class="text-2xl font-bold mb-2">Real Cost of Inaction: ₹24-84 Lakhs/Year</p>
+            <p class="text-sm text-gray-200">Plus your health, family time, and sanity</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Interactive ROI Calculator -->
+<section class="py-16 bg-gradient-to-br from-[#2D2A6E] to-indigo-900 text-white">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-4xl font-bold text-center mb-4">Calculate Your Real Cost</h2>
+    <p class="text-xl text-center text-gray-200 mb-12">See how much each "alternative" is actually costing you</p>
+
+    <div class="bg-white text-gray-900 rounded-2xl shadow-2xl p-8">
+      <div class="grid md:grid-cols-2 gap-6 mb-8">
+        <div>
+          <label class="block text-sm font-semibold mb-2">Current Monthly Waste (₹)</label>
+          <input
+            type="number"
+            id="currentWaste"
+            class="calculator-input w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none"
+            placeholder="e.g., 200000"
+            value="200000"
+          />
+        </div>
+        <div>
+          <label class="block text-sm font-semibold mb-2">Your Daily Work Hours</label>
+          <input
+            type="number"
+            id="workHours"
+            class="calculator-input w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none"
+            placeholder="e.g., 14"
+            value="14"
+          />
+        </div>
+      </div>
+
+      <button
+        onclick="calculateComparison()"
+        class="w-full bg-[#2D2A6E] hover:bg-indigo-800 text-white font-bold py-4 px-8 rounded-xl transition-all mb-8"
+      >
+        Calculate Real Costs
+      </button>
+
+      <div id="calculationResults" class="hidden">
+        <h3 class="text-2xl font-bold mb-6 text-center">12-Month Total Cost Comparison</h3>
+
+        <div class="space-y-4">
+          <div class="bg-red-50 p-4 rounded-lg border-2 border-red-200">
+            <div class="flex justify-between items-center">
+              <span class="font-semibold">Do Nothing (Current State)</span>
+              <span class="text-2xl font-bold text-red-600" id="doNothingCost">—</span>
+            </div>
+          </div>
+
+          <div class="bg-gray-50 p-4 rounded-lg border-2 border-gray-200">
+            <div class="flex justify-between items-center">
+              <span class="font-semibold">Hire Manager</span>
+              <span class="text-xl font-bold text-gray-700" id="managerCost">—</span>
+            </div>
+          </div>
+
+          <div class="bg-gray-50 p-4 rounded-lg border-2 border-gray-200">
+            <div class="flex justify-between items-center">
+              <span class="font-semibold">Excel Tracking (Your Time)</span>
+              <span class="text-xl font-bold text-gray-700" id="excelCost">—</span>
+            </div>
+          </div>
+
+          <div class="bg-gray-50 p-4 rounded-lg border-2 border-gray-200">
+            <div class="flex justify-between items-center">
+              <span class="font-semibold">Traditional Software</span>
+              <span class="text-xl font-bold text-gray-700" id="softwareCost">—</span>
+            </div>
+          </div>
+
+          <div class="bg-green-50 p-4 rounded-lg border-2 border-green-300">
+            <div class="flex justify-between items-center">
+              <span class="font-semibold text-green-800">RestoPi (Net Savings)</span>
+              <span class="text-2xl font-bold text-green-600" id="restopiSavings">—</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 p-6 bg-yellow-50 border-2 border-yellow-300 rounded-xl text-center">
+          <p class="text-lg font-bold text-yellow-900 mb-2">💡 Key Insight</p>
+          <p class="text-gray-700" id="insightText">Calculate above to see your personalized insight</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Objection Handling FAQ -->
+<section class="py-16 bg-white">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-4xl font-bold text-center mb-4 text-[#2D2A6E]">But What If...</h2>
+    <p class="text-xl text-center text-gray-600 mb-12">Every objection, honestly answered</p>
+
+    <div class="space-y-6">
+      <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:shadow-lg transition-shadow">
+        <summary class="font-bold text-lg text-gray-900 cursor-pointer">
+          "What if I have a small restaurant? Is RestoPi overkill?"
+        </summary>
+        <div class="mt-4 text-gray-700 space-y-2">
+          <p>Small restaurants often waste proportionally MORE than large ones (15-25% vs 10-15%). Our Starter plan (₹25K/month) is designed specifically for single outlets.</p>
+          <p class="font-semibold text-green-600">Reality check: If you're wasting even ₹80K/month (very conservative), you save ₹55K+ monthly. That's a 2.2x ROI.</p>
+          <p>Café Mocha (Pune) - 65 covers - was losing ₹2.2L monthly. Now saving ₹1.6L net after RestoPi cost. <a href="/success-stories" class="text-[#2D2A6E] underline">Read their story →</a></p>
+        </div>
+      </details>
+
+      <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:shadow-lg transition-shadow">
+        <summary class="font-bold text-lg text-gray-900 cursor-pointer">
+          "What if my staff can't use technology?"
+        </summary>
+        <div class="mt-4 text-gray-700 space-y-2">
+          <p>We've heard this 1,000+ times. Here's what actually happens:</p>
+          <p><strong>Day 1 (4 hours):</strong> Our team sets up everything. Your staff watches.</p>
+          <p><strong>Day 2-7:</strong> Staff realizes it's EASIER than current chaos. No complicated Excel sheets, no manual counting.</p>
+          <p><strong>Week 2:</strong> Staff prefers RestoPi because it makes their life easier.</p>
+          <p class="font-semibold text-green-600">Fun fact: 94% of our restaurants have staff age 40+. They all adapted within 3 days. If they can, anyone can.</p>
+        </div>
+      </details>
+
+      <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:shadow-lg transition-shadow">
+        <summary class="font-bold text-lg text-gray-900 cursor-pointer">
+          "What if it doesn't work for my type of cuisine/restaurant?"
+        </summary>
+        <div class="mt-4 text-gray-700 space-y-2">
+          <p>We handle 10 different restaurant segments:</p>
+          <ul class="list-disc list-inside space-y-1 ml-4">
+            <li>Fine Dining (Italian, French, Japanese fusion)</li>
+            <li>QSR (burgers, pizza, sandwiches)</li>
+            <li>Cloud Kitchens (4-5 brands simultaneously)</li>
+            <li>Cafes & Bakeries (pastries, limited shelf life items)</li>
+            <li>Casual Dining (multi-cuisine, large menus)</li>
+            <li>Bars & Pubs (alcohol inventory complexity)</li>
+            <li>Sweet Shops (seasonal demand swings)</li>
+            <li>And more...</li>
+          </ul>
+          <p class="font-semibold text-green-600">We've seen every cuisine from South Indian to Sushi. The AI adapts. That's the point.</p>
+        </div>
+      </details>
+
+      <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:shadow-lg transition-shadow">
+        <summary class="font-bold text-lg text-gray-900 cursor-pointer">
+          "What if I need to cancel? Am I locked in?"
+        </summary>
+        <div class="mt-4 text-gray-700 space-y-2">
+          <p class="font-semibold text-2xl text-green-600 mb-2">60-Day Money-Back Guarantee. Zero questions asked.</p>
+          <p>If RestoPi doesn't save you money in 60 days, we refund every rupee. Plus we give you ₹10,000 for wasting your time.</p>
+          <p>After 60 days: Monthly plans, cancel anytime with 30-day notice. No contracts, no lock-in.</p>
+          <p class="font-semibold">Reality: Our cancellation rate is 2.1%. Once you see the savings, you don't cancel.</p>
+        </div>
+      </details>
+
+      <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:shadow-lg transition-shadow">
+        <summary class="font-bold text-lg text-gray-900 cursor-pointer">
+          "What if I'm already using POS software? Does RestoPi replace it?"
+        </summary>
+        <div class="mt-4 text-gray-700 space-y-2">
+          <p><strong>No, RestoPi integrates with your existing POS.</strong> We don't replace anything - we enhance.</p>
+          <p>Compatible with: Petpooja, Posist, Zomato POS, Swiggy POS, custom systems, and 20+ others.</p>
+          <p>Think of it this way:</p>
+          <p><strong>Your POS:</strong> Records transactions (the "what happened")</p>
+          <p><strong>RestoPi:</strong> Predicts future, prevents waste, optimizes operations (the "what will happen" + "what should we do")</p>
+          <p class="font-semibold text-green-600">They work together. Your POS feeds data → RestoPi creates intelligence.</p>
+        </div>
+      </details>
+
+      <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:shadow-lg transition-shadow">
+        <summary class="font-bold text-lg text-gray-900 cursor-pointer">
+          "I've tried software before. It didn't work. Why would RestoPi be different?"
+        </summary>
+        <div class="mt-4 text-gray-700 space-y-2">
+          <p class="font-semibold mb-2">We hear this a lot. Here's why we're different:</p>
+          <table class="w-full text-sm">
+            <tr class="border-b">
+              <td class="py-2 font-semibold">Traditional Software</td>
+              <td class="py-2 font-semibold text-green-600">RestoPi</td>
+            </tr>
+            <tr class="border-b">
+              <td class="py-2">You set it up (painful)</td>
+              <td class="py-2">We set it up (4 hours, done)</td>
+            </tr>
+            <tr class="border-b">
+              <td class="py-2">Reactive reports</td>
+              <td class="py-2">Predictive intelligence</td>
+            </tr>
+            <tr class="border-b">
+              <td class="py-2">You analyze data</td>
+              <td class="py-2">AI analyzes, you act</td>
+            </tr>
+            <tr class="border-b">
+              <td class="py-2">No guarantee</td>
+              <td class="py-2">60-day money-back</td>
+            </tr>
+          </table>
+          <p class="font-semibold text-[#2D2A6E] mt-4">Bottom line: Previous software made you work harder. RestoPi works for you.</p>
+        </div>
+      </details>
+
+      <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:shadow-lg transition-shadow">
+        <summary class="font-bold text-lg text-gray-900 cursor-pointer">
+          "This sounds too good to be true. What's the catch?"
+        </summary>
+        <div class="mt-4 text-gray-700 space-y-2">
+          <p class="font-semibold text-xl mb-3">There is no catch. Here's the truth:</p>
+          <p>Most restaurants waste 15-25% of inventory. It's not because owners are bad - it's because:</p>
+          <ul class="list-disc list-inside space-y-1 ml-4">
+            <li>You can't predict demand accurately (humans guess, AI calculates)</li>
+            <li>You can't watch everything 24/7 (you sleep, AI doesn't)</li>
+            <li>Theft and portion inconsistency are invisible (until AI tracks every gram)</li>
+            <li>You order based on feeling, not data (AI uses 50+ variables)</li>
+          </ul>
+          <p class="mt-3">When you eliminate waste, the money doesn't disappear - it stays in your pocket. That's not magic, that's math.</p>
+          <p class="font-semibold text-green-600">5,000+ restaurants aren't wrong. ₹450 crores saved isn't a coincidence.</p>
+          <p class="bg-yellow-50 p-4 rounded-lg border border-yellow-200 mt-3">
+            <strong>The real question:</strong> If this works for 5,000+ restaurants, what's the risk in trying it for 60 days with a money-back guarantee?
+          </p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA Section -->
+<section class="py-16 bg-gradient-to-r from-green-600 to-emerald-600 text-white">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-4xl md:text-5xl font-bold mb-6">
+      Stop Comparing.<br/>Start Saving.
+    </h2>
+    <p class="text-xl mb-8">
+      While you're reading this, you're losing ₹6-500 per second to waste.<br/>
+      Every day you wait costs you ₹6,000-20,000.
+    </p>
+
+    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 mb-8">
+      <div class="grid md:grid-cols-3 gap-6 mb-6">
+        <div>
+          <div class="text-4xl font-bold">4 Hours</div>
+          <div class="text-sm text-gray-200">Setup Time</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold">₹2L+</div>
+          <div class="text-sm text-gray-200">Monthly Savings</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold">60 Days</div>
+          <div class="text-sm text-gray-200">Money-Back Guarantee</div>
+        </div>
+      </div>
+    </div>
+
+    <a
+      href="https://wa.me/919884248927?text=I%20compared%20all%20options.%20I%20want%20RestoPi%21"
+      target="_blank"
+      class="inline-block bg-white hover:bg-gray-100 text-green-600 font-bold py-6 px-12 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-2xl text-xl"
+      onclick="if(window.trackEvent) window.trackEvent('why_restopi_final_cta', {location: 'bottom_cta'})"
+    >
+      📱 Choose RestoPi - Start Saving Today
+    </a>
+    <p class="text-sm mt-6 text-gray-200">
+      Join 5,000+ restaurants who stopped comparing and started saving
+    </p>
+  </div>
+</section>
+
+<!-- Calculator Script -->
+<script>
+  function calculateComparison() {
+    const waste = parseInt(document.getElementById('currentWaste').value) || 200000;
+    const hours = parseInt(document.getElementById('workHours').value) || 14;
+
+    // Annual calculations
+    const annualWaste = waste * 12;
+    const hourlyValue = 2000; // Owner's time worth ₹2K/hour
+    const excelTime = 3; // hours per day for Excel tracking
+    const annualTimeValue = excelTime * hourlyValue * 365;
+
+    // Costs over 12 months
+    const doNothingCost = annualWaste;
+    const managerCost = (50000 * 12) + (annualWaste * 0.7); // Manager reduces waste by ~30%
+    const excelCost = annualTimeValue + (annualWaste * 0.8); // Excel reduces waste by ~20%
+    const softwareCost = 300000 + (40000 * 12) + (annualWaste * 0.6); // Setup + monthly, reduces by ~40%
+    const restopiCost = 40000 * 12; // RestoPi monthly cost
+    const restopiWasteReduction = annualWaste * 0.75; // 75% waste reduction
+    const restopiSavings = restopiWasteReduction - restopiCost;
+
+    // Display results
+    document.getElementById('calculationResults').classList.remove('hidden');
+    document.getElementById('doNothingCost').textContent = `₹${(doNothingCost / 100000).toFixed(1)}L in losses`;
+    document.getElementById('managerCost').textContent = `₹${(managerCost / 100000).toFixed(1)}L total cost`;
+    document.getElementById('excelCost').textContent = `₹${(excelCost / 100000).toFixed(1)}L total cost`;
+    document.getElementById('softwareCost').textContent = `₹${(softwareCost / 100000).toFixed(1)}L total cost`;
+    document.getElementById('restopiSavings').textContent = `+₹${(restopiSavings / 100000).toFixed(1)}L NET SAVINGS`;
+
+    const roiMultiple = (restopiSavings / restopiCost).toFixed(1);
+    document.getElementById('insightText').innerHTML = `RestoPi delivers <strong>${roiMultiple}x ROI</strong> for your restaurant. You'd save <strong>₹${((restopiSavings - doNothingCost) / 100000).toFixed(1)}L more</strong> with RestoPi than doing nothing. The choice is obvious.`;
+
+    // Track calculation
+    if (window.trackEvent) {
+      window.trackEvent('roi_calculator_used', {
+        waste_amount: waste,
+        work_hours: hours,
+        calculated_savings: restopiSavings
+      });
+    }
+  }
+
+  // Track page engagement
+  if (window.trackEvent) {
+    window.trackEvent('why_restopi_page_view');
+
+    // Track scroll depth
+    let maxScroll = 0;
+    window.addEventListener('scroll', function() {
+      const scrollPercent = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+      if (scrollPercent > maxScroll) {
+        maxScroll = scrollPercent;
+        if (maxScroll > 50 && maxScroll < 55) {
+          window.trackEvent('why_restopi_scroll', { depth: '50%' });
+        } else if (maxScroll > 90) {
+          window.trackEvent('why_restopi_scroll', { depth: '100%' });
+        }
+      }
+    });
+  }
+</script>
+
+<WhatsAppButton />
+<Footer />
+</BaseLayout>

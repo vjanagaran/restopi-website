@@ -1,0 +1,609 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+import WhatsAppButton from '../components/WhatsAppButton.astro';
+---
+
+<BaseLayout
+  title="Restaurant Waste Calculator - Calculate Your Monthly Food Waste | RestoPi"
+  description="Free restaurant waste calculator. Calculate exactly how much you're losing to food waste monthly. Get personalized recommendations to save ₹2+ lakhs. Used by 5,000+ restaurants."
+>
+<Navigation />
+
+<style>
+  .calculator-section {
+    transition: all 0.3s ease;
+  }
+  .input-field {
+    transition: all 0.3s ease;
+  }
+  .input-field:focus {
+    transform: scale(1.02);
+    box-shadow: 0 0 0 3px rgba(45, 42, 110, 0.1);
+  }
+  .result-card {
+    animation: slideIn 0.5s ease-out;
+  }
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .waste-source-item:hover {
+    transform: translateX(5px);
+  }
+  .progress-bar {
+    transition: width 0.6s ease-out;
+  }
+</style>
+
+<!-- Hero Section -->
+<section class="bg-gradient-to-br from-[#2D2A6E] via-indigo-900 to-[#C2410C] text-white py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6">
+        How Much Are You<br/>
+        <span class="text-red-400">Losing to Waste?</span>
+      </h1>
+      <p class="text-xl md:text-2xl mb-8 text-gray-200">
+        Free Restaurant Waste Calculator<br/>
+        Know exactly what you're losing. Get a personalized action plan.
+      </p>
+      <div class="inline-block bg-white/10 backdrop-blur-sm px-6 py-3 rounded-full">
+        <p class="text-lg">
+          ⏱️ Takes 2 minutes • 📊 Instant results • 💰 Discover your savings potential
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Calculator Section -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-2xl shadow-2xl p-8 md:p-12">
+      <div class="mb-8">
+        <h2 class="text-3xl font-bold text-[#2D2A6E] mb-3">Restaurant Waste Calculator</h2>
+        <p class="text-gray-600">Answer a few questions to discover your exact waste and savings potential</p>
+      </div>
+
+      <form id="wasteCalculator" class="space-y-6">
+        <!-- Step 1: Basic Info -->
+        <div class="calculator-section" data-step="1">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">📋 Step 1: Basic Information</h3>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm font-semibold mb-2 text-gray-700">Restaurant Type</label>
+              <select id="restaurantType" class="input-field w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none" required>
+                <option value="">Select type...</option>
+                <option value="fine-dining">Fine Dining</option>
+                <option value="qsr">Quick Service (QSR)</option>
+                <option value="casual-dining">Casual Dining</option>
+                <option value="cloud-kitchen">Cloud Kitchen</option>
+                <option value="cafe">Cafe & Bakery</option>
+                <option value="bar">Bar & Pub</option>
+                <option value="food-court">Food Court</option>
+                <option value="sweet-shop">Sweet Shop</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold mb-2 text-gray-700">Number of Outlets</label>
+              <input type="number" id="outlets" min="1" max="100" value="1" class="input-field w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none" required />
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold mb-2 text-gray-700">Daily Orders (Average)</label>
+              <input type="number" id="dailyOrders" min="10" placeholder="e.g., 150" class="input-field w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none" required />
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold mb-2 text-gray-700">Average Ticket Size (₹)</label>
+              <input type="number" id="ticketSize" min="50" placeholder="e.g., 350" class="input-field w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none" required />
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Waste Sources -->
+        <div class="calculator-section border-t pt-6" data-step="2">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">🗑️ Step 2: Current Waste Indicators</h3>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-semibold mb-2 text-gray-700">
+                Food items thrown away daily (approx. value)
+                <span class="text-gray-500 font-normal">(If you know)</span>
+              </label>
+              <input type="number" id="dailyWaste" min="0" placeholder="e.g., 2000" class="input-field w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none" />
+              <p class="text-xs text-gray-500 mt-1">Leave blank if unknown - we'll estimate for you</p>
+            </div>
+
+            <div class="bg-gray-50 p-6 rounded-lg">
+              <p class="font-semibold text-gray-900 mb-3">Select waste issues you experience (check all that apply):</p>
+              <div class="grid md:grid-cols-2 gap-3">
+                <label class="flex items-center space-x-3 cursor-pointer">
+                  <input type="checkbox" name="wasteIssues" value="overproduction" class="w-5 h-5 text-[#2D2A6E]" />
+                  <span class="text-sm">Over-production / cooking too much</span>
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer">
+                  <input type="checkbox" name="wasteIssues" value="spoilage" class="w-5 h-5 text-[#2D2A6E]" />
+                  <span class="text-sm">Ingredients spoiling before use</span>
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer">
+                  <input type="checkbox" name="wasteIssues" value="portions" class="w-5 h-5 text-[#2D2A6E]" />
+                  <span class="text-sm">Inconsistent portion sizes</span>
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer">
+                  <input type="checkbox" name="wasteIssues" value="ordering" class="w-5 h-5 text-[#2D2A6E]" />
+                  <span class="text-sm">Over-ordering inventory</span>
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer">
+                  <input type="checkbox" name="wasteIssues" value="demand" class="w-5 h-5 text-[#2D2A6E]" />
+                  <span class="text-sm">Can't predict demand accurately</span>
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer">
+                  <input type="checkbox" name="wasteIssues" value="theft" class="w-5 h-5 text-[#2D2A6E]" />
+                  <span class="text-sm">Suspected theft or pilferage</span>
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer">
+                  <input type="checkbox" name="wasteIssues" value="prep" class="w-5 h-5 text-[#2D2A6E]" />
+                  <span class="text-sm">Prep waste (trimming, peeling)</span>
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer">
+                  <input type="checkbox" name="wasteIssues" value="customer" class="w-5 h-5 text-[#2D2A6E]" />
+                  <span class="text-sm">Customer plate waste</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3: Operations -->
+        <div class="calculator-section border-t pt-6" data-step="3">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">⏰ Step 3: Operational Details</h3>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm font-semibold mb-2 text-gray-700">How do you track inventory?</label>
+              <select id="inventoryMethod" class="input-field w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none" required>
+                <option value="none">No tracking / mental notes</option>
+                <option value="paper">Paper-based / registers</option>
+                <option value="excel">Excel spreadsheets</option>
+                <option value="software">Restaurant management software</option>
+                <option value="erp">ERP system</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold mb-2 text-gray-700">Time spent on inventory daily (hours)</label>
+              <input type="number" id="inventoryTime" min="0" max="24" step="0.5" placeholder="e.g., 2.5" class="input-field w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none" required />
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold mb-2 text-gray-700">City</label>
+              <select id="city" class="input-field w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none">
+                <option value="other">Other</option>
+                <option value="mumbai">Mumbai</option>
+                <option value="delhi">Delhi NCR</option>
+                <option value="bangalore">Bangalore</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="pune">Pune</option>
+                <option value="chennai">Chennai</option>
+                <option value="kolkata">Kolkata</option>
+                <option value="ahmedabad">Ahmedabad</option>
+                <option value="jaipur">Jaipur</option>
+                <option value="chandigarh">Chandigarh</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold mb-2 text-gray-700">Monthly food cost (₹)</label>
+              <input type="number" id="foodCost" min="10000" placeholder="e.g., 400000" class="input-field w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#2D2A6E] focus:outline-none" required />
+            </div>
+          </div>
+        </div>
+
+        <!-- Calculate Button -->
+        <div class="text-center pt-6">
+          <button type="submit" class="bg-gradient-to-r from-[#2D2A6E] to-indigo-600 hover:from-indigo-700 hover:to-[#2D2A6E] text-white font-bold py-5 px-12 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-xl text-lg">
+            🧮 Calculate My Waste & Savings
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Results Section (Hidden until calculated) -->
+<section id="resultsSection" class="hidden py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-[#2D2A6E] mb-4">Your Waste Analysis Report</h2>
+      <p class="text-xl text-gray-600">Based on your restaurant data and industry benchmarks</p>
+    </div>
+
+    <!-- Key Metrics Cards -->
+    <div class="grid md:grid-cols-3 gap-6 mb-12">
+      <!-- Monthly Waste -->
+      <div class="result-card bg-gradient-to-br from-red-50 to-red-100 p-8 rounded-2xl shadow-lg border-2 border-red-200">
+        <div class="text-sm text-red-600 font-semibold mb-2">💸 ESTIMATED MONTHLY WASTE</div>
+        <div class="text-5xl font-bold text-red-700 mb-2" id="resultWaste">—</div>
+        <div class="text-sm text-gray-700">That's <span id="resultDailyWaste" class="font-bold">—</span> wasted every single day</div>
+        <div class="mt-4 pt-4 border-t border-red-300">
+          <div class="text-xs text-gray-600">Annual waste projection</div>
+          <div class="text-2xl font-bold text-red-800" id="resultAnnualWaste">—</div>
+        </div>
+      </div>
+
+      <!-- Potential Savings -->
+      <div class="result-card bg-gradient-to-br from-green-50 to-emerald-100 p-8 rounded-2xl shadow-lg border-2 border-green-200">
+        <div class="text-sm text-green-600 font-semibold mb-2">💰 POTENTIAL MONTHLY SAVINGS</div>
+        <div class="text-5xl font-bold text-green-700 mb-2" id="resultSavings">—</div>
+        <div class="text-sm text-gray-700">75% waste reduction with RestoPi</div>
+        <div class="mt-4 pt-4 border-t border-green-300">
+          <div class="text-xs text-gray-600">Annual savings potential</div>
+          <div class="text-2xl font-bold text-green-800" id="resultAnnualSavings">—</div>
+        </div>
+      </div>
+
+      <!-- ROI -->
+      <div class="result-card bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-2xl shadow-lg border-2 border-indigo-200">
+        <div class="text-sm text-indigo-600 font-semibold mb-2">📈 RESTOPI ROI</div>
+        <div class="text-5xl font-bold text-indigo-700 mb-2" id="resultROI">—</div>
+        <div class="text-sm text-gray-700">Return on investment multiple</div>
+        <div class="mt-4 pt-4 border-t border-indigo-300">
+          <div class="text-xs text-gray-600">Payback period</div>
+          <div class="text-2xl font-bold text-indigo-800" id="resultPayback">—</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Waste Breakdown -->
+    <div class="bg-gray-50 rounded-2xl p-8 mb-12">
+      <h3 class="text-2xl font-bold text-gray-900 mb-6">🔍 Your Waste Breakdown</h3>
+      <div id="wasteBreakdown" class="space-y-4">
+        <!-- Populated by JavaScript -->
+      </div>
+    </div>
+
+    <!-- Personalized Recommendations -->
+    <div class="bg-gradient-to-br from-[#2D2A6E] to-indigo-900 text-white rounded-2xl p-8 mb-12">
+      <h3 class="text-2xl font-bold mb-6">💡 Personalized Recommendations</h3>
+      <div id="recommendations" class="space-y-4">
+        <!-- Populated by JavaScript -->
+      </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="bg-green-50 border-2 border-green-200 rounded-2xl p-8 text-center">
+      <h3 class="text-3xl font-bold text-[#2D2A6E] mb-4">
+        Ready to Save <span id="ctaSavings" class="text-green-600">₹2+ Lakhs</span> Monthly?
+      </h3>
+      <p class="text-lg text-gray-700 mb-6">
+        5,000+ restaurants trust RestoPi to eliminate waste and boost profits.<br/>
+        Join them with zero risk - 60-day money-back guarantee.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a
+          id="wasteCalcWhatsApp"
+          href="https://wa.me/919884248927?text=I%20used%20the%20waste%20calculator.%20I%20want%20to%20save%20money!"
+          target="_blank"
+          class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-5 px-10 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-xl"
+        >
+          📱 Get Started on WhatsApp
+        </a>
+
+        <button
+          onclick="window.print()"
+          class="inline-block bg-white hover:bg-gray-100 text-[#2D2A6E] font-bold py-5 px-10 rounded-xl transition-all duration-300 border-2 border-[#2D2A6E]"
+        >
+          📄 Download This Report
+        </button>
+      </div>
+
+      <p class="text-sm text-gray-600 mt-6">
+        ✅ 4-hour setup &nbsp;|&nbsp; ✅ No contracts &nbsp;|&nbsp; ✅ 60-day guarantee
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Educational Content -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-4xl font-bold text-center mb-4 text-[#2D2A6E]">Understanding Restaurant Food Waste</h2>
+    <p class="text-xl text-center text-gray-600 mb-12">The hidden profit killer in every restaurant</p>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Waste Source 1 -->
+      <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all waste-source-item">
+        <div class="text-4xl mb-4">🍽️</div>
+        <h3 class="text-xl font-bold mb-3 text-gray-900">Over-Production</h3>
+        <p class="text-gray-600 mb-4">Cooking more than you can sell. Happens when you can't predict demand accurately.</p>
+        <div class="bg-red-50 p-3 rounded-lg">
+          <p class="text-sm font-semibold text-red-700">Typical Loss: 20-30% of total waste</p>
+        </div>
+      </div>
+
+      <!-- Waste Source 2 -->
+      <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all waste-source-item">
+        <div class="text-4xl mb-4">🥬</div>
+        <h3 class="text-xl font-bold mb-3 text-gray-900">Spoilage</h3>
+        <p class="text-gray-600 mb-4">Ingredients expiring before use. Result of poor inventory rotation and over-ordering.</p>
+        <div class="bg-red-50 p-3 rounded-lg">
+          <p class="text-sm font-semibold text-red-700">Typical Loss: 15-25% of total waste</p>
+        </div>
+      </div>
+
+      <!-- Waste Source 3 -->
+      <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all waste-source-item">
+        <div class="text-4xl mb-4">⚖️</div>
+        <h3 class="text-xl font-bold mb-3 text-gray-900">Portion Inconsistency</h3>
+        <p class="text-gray-600 mb-4">Chefs eyeballing portions. Too much food on plates = money in the trash.</p>
+        <div class="bg-red-50 p-3 rounded-lg">
+          <p class="text-sm font-semibold text-red-700">Typical Loss: 10-20% of total waste</p>
+        </div>
+      </div>
+
+      <!-- Waste Source 4 -->
+      <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all waste-source-item">
+        <div class="text-4xl mb-4">🔪</div>
+        <h3 class="text-xl font-bold mb-3 text-gray-900">Preparation Waste</h3>
+        <p class="text-gray-600 mb-4">Trimming, peeling, unusable parts. Can be reduced with better planning and usage.</p>
+        <div class="bg-red-50 p-3 rounded-lg">
+          <p class="text-sm font-semibold text-red-700">Typical Loss: 8-15% of total waste</p>
+        </div>
+      </div>
+
+      <!-- Waste Source 5 -->
+      <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all waste-source-item">
+        <div class="text-4xl mb-4">🕵️</div>
+        <h3 class="text-xl font-bold mb-3 text-gray-900">Theft & Pilferage</h3>
+        <p class="text-gray-600 mb-4">Staff taking inventory, oversized portions for friends. Often invisible without tracking.</p>
+        <div class="bg-red-50 p-3 rounded-lg">
+          <p class="text-sm font-semibold text-red-700">Typical Loss: 5-15% of total waste</p>
+        </div>
+      </div>
+
+      <!-- Waste Source 6 -->
+      <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all waste-source-item">
+        <div class="text-4xl mb-4">📦</div>
+        <h3 class="text-xl font-bold mb-3 text-gray-900">Poor Inventory Management</h3>
+        <p class="text-gray-600 mb-4">Ordering based on feeling, not data. Double-ordering. Items lost in storage.</p>
+        <div class="bg-red-50 p-3 rounded-lg">
+          <p class="text-sm font-semibold text-red-700">Typical Loss: 10-18% of total waste</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Industry Stats -->
+    <div class="mt-12 bg-white p-8 rounded-2xl shadow-lg">
+      <h3 class="text-2xl font-bold text-center mb-6 text-[#2D2A6E]">Industry Statistics</h3>
+      <div class="grid md:grid-cols-4 gap-6 text-center">
+        <div>
+          <div class="text-4xl font-bold text-red-600">15-25%</div>
+          <div class="text-sm text-gray-600 mt-2">Food cost lost to waste (industry average)</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold text-red-600">₹2-7L</div>
+          <div class="text-sm text-gray-600 mt-2">Average monthly waste per restaurant</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold text-green-600">75%</div>
+          <div class="text-sm text-gray-600 mt-2">Waste reduction possible with AI</div>
+        </div>
+        <div>
+          <div class="text-4xl font-bold text-green-600">4 days</div>
+          <div class="text-sm text-gray-600 mt-2">Average payback period with RestoPi</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How RestoPi Helps -->
+<section class="py-16 bg-white">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-4xl font-bold mb-6 text-[#2D2A6E]">How RestoPi Eliminates These Waste Sources</h2>
+
+    <div class="space-y-6 text-left">
+      <div class="flex items-start gap-4 p-6 bg-green-50 rounded-xl">
+        <div class="text-3xl">🤖</div>
+        <div>
+          <h3 class="font-bold text-lg mb-2">AI-Powered Demand Prediction</h3>
+          <p class="text-gray-700">95% accurate forecasts tell you exactly what to cook. No more over-production guesswork.</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4 p-6 bg-green-50 rounded-xl">
+        <div class="text-3xl">📊</div>
+        <div>
+          <h3 class="font-bold text-lg mb-2">Real-Time Inventory Tracking</h3>
+          <p class="text-gray-700">Know what you have, what's expiring soon, and what to order. Zero spoilage.</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4 p-6 bg-green-50 rounded-xl">
+        <div class="text-3xl">⚖️</div>
+        <div>
+          <h3 class="font-bold text-lg mb-2">Automated Portion Control</h3>
+          <p class="text-gray-700">Track every gram. Alert when portions are inconsistent. Catch theft instantly.</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4 p-6 bg-green-50 rounded-xl">
+        <div class="text-3xl">🔔</div>
+        <div>
+          <h3 class="font-bold text-lg mb-2">Predictive Alerts</h3>
+          <p class="text-gray-700">Get warned before problems happen. "Low on tomatoes for tomorrow's orders" - order today.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-12">
+      <a
+        href="/success-stories"
+        class="inline-block bg-[#2D2A6E] hover:bg-indigo-800 text-white font-bold py-4 px-8 rounded-xl transition-all"
+      >
+        See Real Results from 5,000+ Restaurants →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Calculator JavaScript -->
+<script>
+  const wasteMultipliers = {
+    'fine-dining': 0.22,
+    'qsr': 0.18,
+    'casual-dining': 0.20,
+    'cloud-kitchen': 0.16,
+    'cafe': 0.19,
+    'bar': 0.21,
+    'food-court': 0.15,
+    'sweet-shop': 0.17
+  };
+
+  document.getElementById('wasteCalculator').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    // Get form values
+    const restaurantType = document.getElementById('restaurantType').value;
+    const outlets = parseInt(document.getElementById('outlets').value) || 1;
+    const dailyOrders = parseInt(document.getElementById('dailyOrders').value) || 0;
+    const ticketSize = parseInt(document.getElementById('ticketSize').value) || 0;
+    const dailyWaste = parseInt(document.getElementById('dailyWaste').value) || 0;
+    const inventoryTime = parseFloat(document.getElementById('inventoryTime').value) || 0;
+    const foodCost = parseInt(document.getElementById('foodCost').value) || 0;
+    const city = document.getElementById('city').value;
+    const inventoryMethod = document.getElementById('inventoryMethod').value;
+
+    // Get selected waste issues
+    const wasteIssues = Array.from(document.querySelectorAll('input[name="wasteIssues"]:checked'))
+      .map(cb => cb.value);
+
+    // Calculate monthly revenue
+    const monthlyRevenue = dailyOrders * ticketSize * 30;
+
+    // Calculate waste
+    let monthlyWaste;
+    if (dailyWaste > 0) {
+      monthlyWaste = dailyWaste * 30 * outlets;
+    } else {
+      // Estimate based on food cost and type
+      const wasteMultiplier = wasteMultipliers[restaurantType] || 0.18;
+      monthlyWaste = foodCost * wasteMultiplier * outlets;
+    }
+
+    // Add waste multiplier based on issues
+    const issueMultiplier = 1 + (wasteIssues.length * 0.05); // 5% more waste per issue
+    monthlyWaste = monthlyWaste * issueMultiplier;
+
+    // Calculate savings (75% waste reduction)
+    const potentialSavings = monthlyWaste * 0.75;
+
+    // Calculate ROI
+    const restopiCost = outlets === 1 ? 25000 : 25000 + ((outlets - 1) * 10000);
+    const netSavings = potentialSavings - restopiCost;
+    const roi = potentialSavings / restopiCost;
+    const paybackDays = Math.ceil((restopiCost / potentialSavings) * 30);
+
+    // Display results
+    document.getElementById('resultWaste').textContent = `₹${(monthlyWaste / 100000).toFixed(2)}L`;
+    document.getElementById('resultDailyWaste').textContent = `₹${Math.round(monthlyWaste / 30).toLocaleString()}`;
+    document.getElementById('resultAnnualWaste').textContent = `₹${(monthlyWaste * 12 / 10000000).toFixed(2)}Cr`;
+
+    document.getElementById('resultSavings').textContent = `₹${(netSavings / 100000).toFixed(2)}L`;
+    document.getElementById('resultAnnualSavings').textContent = `₹${(netSavings * 12 / 10000000).toFixed(2)}Cr`;
+
+    document.getElementById('resultROI').textContent = `${roi.toFixed(1)}x`;
+    document.getElementById('resultPayback').textContent = `${paybackDays} days`;
+
+    document.getElementById('ctaSavings').textContent = `₹${(netSavings / 100000).toFixed(1)}L+`;
+
+    // Build waste breakdown
+    const breakdown = [
+      { name: 'Over-production', percent: 25, amount: monthlyWaste * 0.25 },
+      { name: 'Spoilage & expiration', percent: 20, amount: monthlyWaste * 0.20 },
+      { name: 'Portion inconsistency', percent: 18, amount: monthlyWaste * 0.18 },
+      { name: 'Poor inventory management', percent: 15, amount: monthlyWaste * 0.15 },
+      { name: 'Preparation waste', percent: 12, amount: monthlyWaste * 0.12 },
+      { name: 'Theft & pilferage', percent: 10, amount: monthlyWaste * 0.10 }
+    ];
+
+    const breakdownHTML = breakdown.map(item => `
+      <div class="flex items-center justify-between p-4 bg-white rounded-lg">
+        <div class="flex-1">
+          <div class="flex justify-between mb-2">
+            <span class="font-semibold text-gray-900">${item.name}</span>
+            <span class="font-bold text-red-600">₹${(item.amount / 1000).toFixed(0)}K/month</span>
+          </div>
+          <div class="w-full bg-gray-200 rounded-full h-3">
+            <div class="progress-bar bg-red-500 h-3 rounded-full" style="width: ${item.percent}%"></div>
+          </div>
+        </div>
+      </div>
+    `).join('');
+    document.getElementById('wasteBreakdown').innerHTML = breakdownHTML;
+
+    // Build recommendations
+    const recommendations = [];
+    if (wasteIssues.includes('demand') || wasteIssues.includes('overproduction')) {
+      recommendations.push('🎯 <strong>AI Demand Prediction</strong>: Know exactly what to cook 3 days in advance. Eliminate guesswork.');
+    }
+    if (wasteIssues.includes('spoilage') || wasteIssues.includes('ordering')) {
+      recommendations.push('📦 <strong>Smart Inventory Management</strong>: Track expiry dates, auto-order when low, FIFO rotation.');
+    }
+    if (wasteIssues.includes('portions') || wasteIssues.includes('theft')) {
+      recommendations.push('⚖️ <strong>Portion Control System</strong>: Track every gram, catch theft, ensure consistency.');
+    }
+    if (inventoryTime > 2) {
+      recommendations.push(`⏰ <strong>Save ${inventoryTime} hours daily</strong>: Automate inventory tracking. Get your life back.`);
+    }
+    if (inventoryMethod === 'none' || inventoryMethod === 'paper') {
+      recommendations.push('📊 <strong>Upgrade from ${inventoryMethod === "none" ? "no system" : "paper"}</strong>: Real-time digital tracking saves ₹50K+ monthly.');
+    }
+
+    recommendations.push(`🏆 <strong>For ${restaurantType} restaurants</strong>: Our ${restaurantType} clients save an average of ₹${(potentialSavings / 100000).toFixed(1)}L monthly.`);
+
+    const recommendationsHTML = recommendations.map(rec => `
+      <div class="flex items-start gap-3 p-4 bg-white/10 rounded-lg">
+        <div class="text-white">${rec}</div>
+      </div>
+    `).join('');
+    document.getElementById('recommendations').innerHTML = recommendationsHTML;
+
+    // Update WhatsApp link
+    const wasteCalcWhatsApp = document.getElementById('wasteCalcWhatsApp');
+    wasteCalcWhatsApp.href = `https://wa.me/919884248927?text=${encodeURIComponent(`I used your waste calculator. I'm losing ₹${(monthlyWaste / 100000).toFixed(1)}L monthly! I want to save ₹${(netSavings / 100000).toFixed(1)}L with RestoPi.`)}`;
+
+    // Show results
+    document.getElementById('resultsSection').classList.remove('hidden');
+    document.getElementById('resultsSection').scrollIntoView({ behavior: 'smooth' });
+
+    // Track calculation
+    if (window.trackEvent) {
+      window.trackEvent('waste_calculator_completed', {
+        restaurant_type: restaurantType,
+        outlets: outlets,
+        monthly_waste: monthlyWaste,
+        potential_savings: potentialSavings,
+        roi: roi,
+        city: city,
+        waste_issues: wasteIssues.join(',')
+      });
+    }
+  });
+</script>
+
+<WhatsAppButton />
+<Footer />
+</BaseLayout>

@@ -1,0 +1,343 @@
+{
+  "cities": [
+    {
+      "id": "mumbai",
+      "name": "Mumbai",
+      "state": "Maharashtra",
+      "slug": "mumbai",
+      "region": "West",
+      "featured": true,
+      "stats": {
+        "restaurantsServed": "850+",
+        "averageSavings": "¹2.8 Lakhs/month",
+        "totalSaved": "¹142 Crores",
+        "topSegments": ["Fine Dining", "Casual Dining", "QSR"]
+      },
+      "insights": {
+        "commonWasteSources": ["High-end ingredients (seafood, imported items)", "Banquet event overproduction", "Peak hour inventory mismanagement"],
+        "averageWastePercentage": "18-22%",
+        "peakSeasons": ["Wedding season (Nov-Feb)", "Festival season (Oct-Nov)"],
+        "challenges": ["High real estate costs", "Premium ingredient sourcing", "Staff turnover"]
+      },
+      "localSuccessStory": {
+        "restaurantName": "Spice Route",
+        "segment": "Fine Dining",
+        "location": "Bandra",
+        "savings": "¹3.2 Lakhs/month",
+        "quote": "RestoPi understands Mumbai's fast-paced restaurant scene. From Bandra to Colaba, they know what works."
+      },
+      "neighborhoods": ["Bandra", "Andheri", "Powai", "BKC", "Colaba", "Lower Parel", "Worli", "Juhu"],
+      "contactPhone": "+91 98842-48927",
+      "seoKeywords": ["restaurant management Mumbai", "reduce food waste Mumbai", "restaurant intelligence Mumbai", "Mumbai cloud kitchen"],
+      "metaDescription": "RestoPi has helped 850+ Mumbai restaurants save ¹142 crores collectively. Join establishments in Bandra, BKC, and Colaba saving ¹2.8L monthly."
+    },
+    {
+      "id": "delhi",
+      "name": "Delhi NCR",
+      "state": "Delhi",
+      "slug": "delhi-ncr",
+      "region": "North",
+      "featured": true,
+      "stats": {
+        "restaurantsServed": "720+",
+        "averageSavings": "¹2.5 Lakhs/month",
+        "totalSaved": "¹108 Crores",
+        "topSegments": ["Cloud Kitchens", "QSR", "Casual Dining"]
+      },
+      "insights": {
+        "commonWasteSources": ["Multi-brand cloud kitchen complexity", "Delivery-focused overproduction", "North Indian cuisine portion variability"],
+        "averageWastePercentage": "16-20%",
+        "peakSeasons": ["Winter (Oct-Feb)", "Festival season (Diwali, Holi)"],
+        "challenges": ["Delivery aggregator management", "Multi-location coordination", "Seasonal demand swings"]
+      },
+      "localSuccessStory": {
+        "restaurantName": "Cloud Curry Kitchen",
+        "segment": "Cloud Kitchen",
+        "location": "Gurugram",
+        "savings": "¹2.8 Lakhs/month",
+        "quote": "Managing 4 brands from one kitchen was chaos. RestoPi brought order and profitability to our Gurugram operation."
+      },
+      "neighborhoods": ["Connaught Place", "Gurugram", "Noida", "Hauz Khas", "Saket", "Vasant Vihar", "Greater Kailash"],
+      "contactPhone": "+91 98842-48927",
+      "seoKeywords": ["restaurant management Delhi", "cloud kitchen Delhi NCR", "reduce food waste Gurugram", "restaurant intelligence Delhi"],
+      "metaDescription": "720+ Delhi NCR restaurants trust RestoPi. Cloud kitchens in Gurugram and QSRs in Noida save ¹2.5L monthly with AI-powered waste prevention."
+    },
+    {
+      "id": "bangalore",
+      "name": "Bangalore",
+      "state": "Karnataka",
+      "slug": "bangalore",
+      "region": "South",
+      "featured": true,
+      "stats": {
+        "restaurantsServed": "680+",
+        "averageSavings": "¹2.6 Lakhs/month",
+        "totalSaved": "¹106 Crores",
+        "topSegments": ["QSR", "Cloud Kitchens", "Cafes & Bakeries"]
+      },
+      "insights": {
+        "commonWasteSources": ["Tech-savvy demographic's menu experimentation", "Cafe culture pastry waste", "Multi-cuisine offerings"],
+        "averageWastePercentage": "15-19%",
+        "peakSeasons": ["Startup funding waves (tech crowd spending)", "Weekend brunch culture"],
+        "challenges": ["High competition", "Tech-savvy customer expectations", "Rapid menu innovation"]
+      },
+      "localSuccessStory": {
+        "restaurantName": "Burger Bliss",
+        "segment": "QSR",
+        "location": "Koramangala",
+        "savings": "¹4.5 Lakhs/month (3 outlets)",
+        "quote": "Bangalore's QSR scene is brutal. RestoPi's multi-outlet dashboard helped us scale from 3 to 5 locations profitably."
+      },
+      "neighborhoods": ["Koramangala", "Indiranagar", "Whitefield", "HSR Layout", "JP Nagar", "Electronic City", "MG Road"],
+      "contactPhone": "+91 98842-48927",
+      "seoKeywords": ["restaurant management Bangalore", "QSR Bangalore", "cloud kitchen Koramangala", "reduce food waste Bangalore"],
+      "metaDescription": "680+ Bangalore restaurants from Koramangala to Whitefield save ¹2.6L monthly with RestoPi. QSRs, cloud kitchens, and cafes trust our AI."
+    },
+    {
+      "id": "hyderabad",
+      "name": "Hyderabad",
+      "state": "Telangana",
+      "slug": "hyderabad",
+      "region": "South",
+      "featured": false,
+      "stats": {
+        "restaurantsServed": "420+",
+        "averageSavings": "¹2.3 Lakhs/month",
+        "totalSaved": "¹58 Crores",
+        "topSegments": ["Casual Dining", "Fine Dining", "Biryani Specialists"]
+      },
+      "insights": {
+        "commonWasteSources": ["Biryani rice portion inconsistency", "Traditional Hyderabadi cuisine complexity", "Wedding catering waste"],
+        "averageWastePercentage": "17-21%",
+        "peakSeasons": ["Wedding season", "Ramadan"],
+        "challenges": ["Traditional cuisine inventory", "Portion consistency", "Meat inventory management"]
+      },
+      "localSuccessStory": {
+        "restaurantName": "Tandoor Tales",
+        "segment": "Casual Dining",
+        "location": "Jubilee Hills",
+        "savings": "¹2.4 Lakhs/month",
+        "quote": "RestoPi's portion control caught ¹1.2L monthly theft. Hyderabad restaurants need this level of intelligence."
+      },
+      "neighborhoods": ["Jubilee Hills", "Banjara Hills", "Gachibowli", "Hitech City", "Madhapur", "Kondapur"],
+      "contactPhone": "+91 98842-48927",
+      "seoKeywords": ["restaurant management Hyderabad", "reduce food waste Hyderabad", "biryani restaurant management", "Hyderabad cloud kitchen"],
+      "metaDescription": "420+ Hyderabad restaurants in Jubilee Hills and Banjara Hills trust RestoPi for waste prevention. Biryani specialists save ¹2.3L monthly."
+    },
+    {
+      "id": "pune",
+      "name": "Pune",
+      "state": "Maharashtra",
+      "slug": "pune",
+      "region": "West",
+      "featured": false,
+      "stats": {
+        "restaurantsServed": "380+",
+        "averageSavings": "¹2.1 Lakhs/month",
+        "totalSaved": "¹48 Crores",
+        "topSegments": ["Cafes & Bakeries", "QSR", "Casual Dining"]
+      },
+      "insights": {
+        "commonWasteSources": ["College crowd unpredictable demand", "Bakery perishable items", "Weekend vs weekday variance"],
+        "averageWastePercentage": "16-20%",
+        "peakSeasons": ["College semester starts", "Weekend cafe culture"],
+        "challenges": ["Student demographics", "Price sensitivity", "Seasonal college closures"]
+      },
+      "localSuccessStory": {
+        "restaurantName": "Café Mocha",
+        "segment": "Cafe & Bakery",
+        "location": "Koregaon Park",
+        "savings": "¹1.6 Lakhs/month",
+        "quote": "Pune's cafe scene is competitive. RestoPi's predictive baking stopped us from throwing away ¹7K of pastries daily."
+      },
+      "neighborhoods": ["Koregaon Park", "Viman Nagar", "Hinjewadi", "Aundh", "Kothrud", "Camp"],
+      "contactPhone": "+91 98842-48927",
+      "seoKeywords": ["restaurant management Pune", "cafe management Pune", "reduce food waste Pune", "bakery intelligence Pune"],
+      "metaDescription": "380+ Pune restaurants save ¹2.1L monthly with RestoPi. Cafes in Koregaon Park and QSRs in Hinjewadi trust our AI for waste prevention."
+    },
+    {
+      "id": "chennai",
+      "name": "Chennai",
+      "state": "Tamil Nadu",
+      "slug": "chennai",
+      "region": "South",
+      "featured": false,
+      "stats": {
+        "restaurantsServed": "340+",
+        "averageSavings": "¹2.2 Lakhs/month",
+        "totalSaved": "¹45 Crores",
+        "topSegments": ["Casual Dining", "Fine Dining", "Quick Service"]
+      },
+      "insights": {
+        "commonWasteSources": ["South Indian breakfast item complexity", "Seafood inventory challenges", "Filter coffee portion waste"],
+        "averageWastePercentage": "15-19%",
+        "peakSeasons": ["Pongal season", "December (NRI visits)", "Wedding season"],
+        "challenges": ["Traditional cuisine ingredients", "Seafood sourcing variability", "Cultural food preferences"]
+      },
+      "localSuccessStory": {
+        "restaurantName": "Marina Spice",
+        "segment": "Casual Dining",
+        "location": "T Nagar",
+        "savings": "¹2.0 Lakhs/month",
+        "quote": "Chennai restaurants have unique challenges. RestoPi understands our cuisine and helps optimize without compromising quality."
+      },
+      "neighborhoods": ["T Nagar", "Anna Nagar", "Adyar", "Velachery", "OMR", "Nungambakkam"],
+      "contactPhone": "+91 98842-48927",
+      "seoKeywords": ["restaurant management Chennai", "reduce food waste Chennai", "South Indian restaurant management", "Chennai cloud kitchen"],
+      "metaDescription": "340+ Chennai restaurants save ¹2.2L monthly. From T Nagar to OMR, South Indian restaurants trust RestoPi's AI intelligence."
+    },
+    {
+      "id": "kolkata",
+      "name": "Kolkata",
+      "state": "West Bengal",
+      "slug": "kolkata",
+      "region": "East",
+      "featured": false,
+      "stats": {
+        "restaurantsServed": "290+",
+        "averageSavings": "¹2.0 Lakhs/month",
+        "totalSaved": "¹35 Crores",
+        "topSegments": ["Fine Dining", "Casual Dining", "Sweet Shops"]
+      },
+      "insights": {
+        "commonWasteSources": ["Bengali sweets shelf life", "Fish and seafood waste", "Rice-based dish portions"],
+        "averageWastePercentage": "17-21%",
+        "peakSeasons": ["Durga Puja", "Bengali New Year", "Wedding season"],
+        "challenges": ["Traditional sweets management", "Fish sourcing", "Seasonal festival spikes"]
+      },
+      "localSuccessStory": {
+        "restaurantName": "Heritage Dhaba",
+        "segment": "Casual Dining",
+        "location": "Park Street",
+        "savings": "¹1.9 Lakhs/month",
+        "quote": "Kolkata's rich culinary heritage deserves smart management. RestoPi respects tradition while bringing efficiency."
+      },
+      "neighborhoods": ["Park Street", "Salt Lake", "Ballygunge", "Alipore", "New Town", "Rajarhat"],
+      "contactPhone": "+91 98842-48927",
+      "seoKeywords": ["restaurant management Kolkata", "reduce food waste Kolkata", "Bengali restaurant management", "sweet shop management"],
+      "metaDescription": "290+ Kolkata restaurants save ¹2.0L monthly. From Park Street to Salt Lake, Bengali restaurants trust RestoPi for waste intelligence."
+    },
+    {
+      "id": "ahmedabad",
+      "name": "Ahmedabad",
+      "state": "Gujarat",
+      "slug": "ahmedabad",
+      "region": "West",
+      "featured": false,
+      "stats": {
+        "restaurantsServed": "260+",
+        "averageSavings": "¹1.9 Lakhs/month",
+        "totalSaved": "¹30 Crores",
+        "topSegments": ["QSR", "Casual Dining", "Sweet Shops"]
+      },
+      "insights": {
+        "commonWasteSources": ["Gujarati thali unlimited portions", "Farsan and snack items", "Street food portions"],
+        "averageWastePercentage": "16-20%",
+        "peakSeasons": ["Navratri", "Uttarayan (kite festival)", "Wedding season"],
+        "challenges": ["Vegetarian cuisine complexity", "Thali unlimited model", "Fast food demand"]
+      },
+      "localSuccessStory": {
+        "restaurantName": "Sanskruti Thali",
+        "segment": "Casual Dining",
+        "location": "SG Highway",
+        "savings": "¹1.8 Lakhs/month",
+        "quote": "Unlimited thali is tough to manage profitably. RestoPi's portion intelligence saved our business model."
+      },
+      "neighborhoods": ["SG Highway", "Satellite", "Maninagar", "Vastrapur", "Bodakdev", "CG Road"],
+      "contactPhone": "+91 98842-48927",
+      "seoKeywords": ["restaurant management Ahmedabad", "reduce food waste Ahmedabad", "Gujarati restaurant management", "thali restaurant intelligence"],
+      "metaDescription": "260+ Ahmedabad restaurants save ¹1.9L monthly. Thali restaurants and QSRs on SG Highway trust RestoPi's AI for portion control."
+    },
+    {
+      "id": "jaipur",
+      "name": "Jaipur",
+      "state": "Rajasthan",
+      "slug": "jaipur",
+      "region": "North",
+      "featured": false,
+      "stats": {
+        "restaurantsServed": "220+",
+        "averageSavings": "¹1.8 Lakhs/month",
+        "totalSaved": "¹24 Crores",
+        "topSegments": ["Fine Dining", "Casual Dining", "Heritage Restaurants"]
+      },
+      "insights": {
+        "commonWasteSources": ["Tourist seasonal demand", "Heritage hotel F&B", "Rajasthani thali portions"],
+        "averageWastePercentage": "18-22%",
+        "peakSeasons": ["Winter tourist season (Oct-Mar)", "Wedding season", "Festivals"],
+        "challenges": ["Tourism seasonality", "Heritage property operations", "Traditional cuisine complexity"]
+      },
+      "localSuccessStory": {
+        "restaurantName": "Rajwada Palace Kitchen",
+        "segment": "Fine Dining",
+        "location": "C-Scheme",
+        "savings": "¹2.2 Lakhs/month",
+        "quote": "Jaipur's heritage restaurants need modern intelligence. RestoPi bridges tradition with technology beautifully."
+      },
+      "neighborhoods": ["C-Scheme", "Vaishali Nagar", "Malviya Nagar", "Raja Park", "Mansarovar"],
+      "contactPhone": "+91 98842-48927",
+      "seoKeywords": ["restaurant management Jaipur", "heritage restaurant management", "reduce food waste Jaipur", "tourist restaurant intelligence"],
+      "metaDescription": "220+ Jaipur restaurants save ¹1.8L monthly. Heritage properties and tourist restaurants trust RestoPi for seasonal demand management."
+    },
+    {
+      "id": "chandigarh",
+      "name": "Chandigarh",
+      "state": "Chandigarh",
+      "slug": "chandigarh",
+      "region": "North",
+      "featured": false,
+      "stats": {
+        "restaurantsServed": "180+",
+        "averageSavings": "¹1.7 Lakhs/month",
+        "totalSaved": "¹18 Crores",
+        "topSegments": ["Casual Dining", "QSR", "Bars & Pubs"]
+      },
+      "insights": {
+        "commonWasteSources": ["Weekend party culture excess", "Punjabi cuisine portions", "Bar inventory management"],
+        "averageWastePercentage": "17-21%",
+        "peakSeasons": ["Weekend rush", "December party season", "Summer (May-June)"],
+        "challenges": ["Weekend peaks", "Alcohol inventory", "North Indian cuisine portions"]
+      },
+      "localSuccessStory": {
+        "restaurantName": "Urban Dhaba",
+        "segment": "Casual Dining",
+        "location": "Sector 17",
+        "savings": "¹1.6 Lakhs/month",
+        "quote": "Chandigarh loves to party and eat big. RestoPi helps us serve generously without wasteful losses."
+      },
+      "neighborhoods": ["Sector 17", "Sector 26", "Elante Mall", "Panchkula", "Mohali"],
+      "contactPhone": "+91 98842-48927",
+      "seoKeywords": ["restaurant management Chandigarh", "reduce food waste Chandigarh", "bar management Chandigarh", "Punjabi restaurant intelligence"],
+      "metaDescription": "180+ Chandigarh restaurants save ¹1.7L monthly. From Sector 17 to Mohali, Punjabi restaurants trust RestoPi's waste intelligence."
+    }
+  ],
+  "regionalStats": {
+    "north": {
+      "cities": ["Delhi NCR", "Chandigarh", "Jaipur"],
+      "totalRestaurants": "1,120+",
+      "totalSaved": "¹150 Crores"
+    },
+    "south": {
+      "cities": ["Bangalore", "Hyderabad", "Chennai"],
+      "totalRestaurants": "1,440+",
+      "totalSaved": "¹209 Crores"
+    },
+    "west": {
+      "cities": ["Mumbai", "Pune", "Ahmedabad"],
+      "totalRestaurants": "1,490+",
+      "totalSaved": "¹220 Crores"
+    },
+    "east": {
+      "cities": ["Kolkata"],
+      "totalRestaurants": "290+",
+      "totalSaved": "¹35 Crores"
+    }
+  },
+  "overallStats": {
+    "totalCities": 10,
+    "totalRestaurants": "5,000+",
+    "totalSaved": "¹450+ Crores",
+    "averageMonthlySavings": "¹2.2 Lakhs",
+    "topSegment": "QSR & Cloud Kitchens"
+  }
+}
